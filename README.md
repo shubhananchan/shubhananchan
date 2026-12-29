@@ -8,6 +8,7 @@ Aerospace, mechanical, EE, and robotics — seeking a Summer 2027 internship.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0B3D91?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/shubhan-anchan-262816385)
 [![Portfolio](https://img.shields.io/badge/Portfolio-FF6B35?style=flat&logo=googlechrome&logoColor=white)](https://its3dmation.com)
+[![Resume](https://img.shields.io/badge/Resume-0B3D91?style=flat&logo=readme&logoColor=white)](https://github.com/shubhananchan/shubhananchan/blob/master/Shubhan_Anchan_Resume.pdf)
 
 </div>
 
