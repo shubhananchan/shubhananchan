@@ -23,11 +23,10 @@ Currently on **PART (Purdue Aerial Robotics Team)**, R&D Mechanisms sub-team, an
 ### 🏆 Patent
 
 **AI-Driven EEG System for Real-Time Epileptic Seizure Detection, Classification, and Remote Diagnosis**
-Indian Patent No. 592441 · Granted 16 June 2026 · [Project repo](https://github.com/shubhananchan/seizure-detection)
+Indian Patent No. 592441 · Granted 16 June 2026
 
 ### Featured projects
 
-[![Seizure Detection](https://img.shields.io/badge/seizure--detection-ML%20%2B%20EEG-0B3D91?style=for-the-badge)](https://github.com/shubhananchan/seizure-detection)
 [![ElectroMate](https://img.shields.io/badge/electromate--wro--hvac--robot-WRO%20Robotics-FF6B35?style=for-the-badge)](https://github.com/shubhananchan/electromate-wro-hvac-robot)
 [![Data Mine](https://img.shields.io/badge/data--mine--projects-The%20Data%20Mine-0B3D91?style=for-the-badge)](https://github.com/shubhananchan/data-mine-projects)
 [![CS193](https://img.shields.io/badge/cs193-Purdue%20Tools-FF6B35?style=for-the-badge)](https://github.com/shubhananchan/cs193)
